@@ -3,21 +3,21 @@
   <img src="./assets/chip-light.svg" width="100%" alt="Carlos — GPU Computing &amp; Runtime Systems">
 </picture>
 
-I study how GPU kernels move data. I also build tools for AI agents.
+GPU kernels, agent memory, and the awkward bits of async code.
 
-> **Learning** · CUDA reductions and tiled matrix multiplication. When can threads safely reuse shared memory?<br>
-> **Working on** · Designing a memory system for personal agents that learn from experience.
+> **Learning** · Tiled GEMM, one warp at a time. Who loads the tile? Who's still reading when the next one lands?<br>
+> **Working on** · Teaching a personal agent to tell “just this once” from “do this every time.”
 
-## Three questions behind my projects
+## Three open questions
 
-**01 / Can an agent forget one experience without losing a skill?**<br>
-`sptem-graph` · The goal is to trace a skill back to the experiences that taught it. Forget one, and the agent should keep what it learned from the others.
+**01 / Can an agent forget the exception and keep the rule?**<br>
+`sptem-graph` · Trace each step of a skill back to its source. Forget one episode, keep the steps supported by others, and stop an old summary from sneaking the exception back in.
 
-**02 / What if the only reviewer who spots a bug gets outvoted?**<br>
-`agent-consensus` · I'm exploring when an independently verified counterexample should override a vote among AI reviewers.
+**02 / Two agents say “ship it.” The third has a repro. Now what?**<br>
+`agent-consensus` · Run the failing input against the exact revision under review. If it disproves the claim, flip the verdict. Keep the votes.
 
-**03 / Why would a robot follow an old command after recovery?**<br>
-`ros2-fault-contract` · My goal is to find sequences of faults that break recovery in ROS 2 and turn them into short regression tests maintainers can replay.
+**03 / You hit cancel. Is the buffer yours again?**<br>
+`Zypher` · *Design notes* — A TCP peer goes quiet mid-read. Sketch the race between cancellation and completion. When is cancellation accepted? When does the coroutine get its result? When can you safely reuse the buffer?
 
 ## Interests
 
