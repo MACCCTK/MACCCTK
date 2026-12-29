@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="169" height="21" viewBox="0 0 169 21">
+<title>Building</title>
+<path d="M3 4v5q0 4 4 4h8m-4-4 4 4-4 4" stroke="#577189" stroke-width="1.45" fill="none"/>
+<text x="19" y="15" font-family="Menlo, Consolas, monospace" font-weight="bold" font-size="12" letter-spacing=".2" fill="#115ba7">Building</text>
+</svg>

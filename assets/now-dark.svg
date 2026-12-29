@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="26" viewBox="0 0 310 26">
+<title>~/now</title>
+<path d="M59 13H299" stroke="#839cb4" stroke-dasharray="4 5" opacity=".62"/><path d="M303 10h6v6h-6z" fill="#55dfcc"/>
+<text x="0" y="18" font-family="Menlo, Consolas, monospace" font-weight="bold" font-size="14" letter-spacing=".2" fill="#55dfcc">~/now</text>
+</svg>
