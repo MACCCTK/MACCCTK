@@ -27,7 +27,7 @@
 
 ### <img src="./assets/interests.svg" width="280" alt="Interests">
 
-**Research**　GPU architecture · World models · Reinforcement learning<br>
+**Research**　GPU architecture · Temporal graphs · Reinforcement learning<br>
 **Building**　Personal agents · Knowledge systems · Developer tools<br>
 **Beyond engineering**　Piano · Fiction writing · Badminton
 
