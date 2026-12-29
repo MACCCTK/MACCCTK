@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="26" viewBox="0 0 280 26">
+  <title>Open questions</title>
+  <style>svg { color: #1254bc } @media (prefers-color-scheme: dark) { svg { color: #70beff } }</style>
+  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+    <path d="m2 9 11-5 11 5-11 5zM2 13l11 5 11-5M2 17l11 5 11-5"/>
+    <path d="M236 15h17l6-6h16" opacity=".65"/>
+    <circle cx="277" cy="9" r="2"/>
+  </g>
+  <text x="36" y="18" font-family="monospace" font-size="14" font-weight="bold" letter-spacing="1.6" fill="currentColor">02 / OPEN QUESTIONS</text>
+</svg>
