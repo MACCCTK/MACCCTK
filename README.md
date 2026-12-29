@@ -1,37 +1,28 @@
-# Hi, I'm Carlos
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/chip-dark.svg">
+  <img src="./assets/chip-light.svg" width="100%" alt="Carlos — GPU Computing &amp; Runtime Systems">
+</picture>
 
-I build infrastructure for reliable AI agents, with a focus on execution coordination, memory governance, and runtime systems.
+I build tools for AI agents and study how GPU kernels move data.
 
-I'm interested in how these systems behave over time: who owns a task, what happens when a worker fails, and how an agent's memory can be traced, corrected, and replayed.
+## Right now
 
-## Selected Work
+- **Learning CUDA** — I'm using reductions and tiled matrix multiplication to learn when threads can safely reuse shared memory.
+- **Designing agent memory** — How can a personal agent forget one experience without losing a skill it learned from several others?
 
-### RaftKV
+## Selected work
 
-Strongly consistent execution coordination for self-hosted agents and workers. It provides fenced task ownership, safe takeover, and single-winner result publication.
+**sptem-graph** · Rust<br>
+A memory library for coding agents. It lets you trace a rule back to its source and retire it when the evidence changes.
 
-### sptem-graph
+**agent-consensus** · C++20<br>
+In a simulated code review, a verified counterexample overturned a 2–1 majority. The library keeps the original votes so you can replay the decision.
 
-A local-first memory governance engine for AI agents. It tracks time-scoped claims and their evidence so developers can explain, replay, and selectively retire agent memories.
+**ros2-fault-contract** · ROS 2<br>
+I test controller recovery in simulation. I shrank a case where a controller accepted a stale command from eight steps to six. The injected bug reproduced on all ten replays.
 
-### Zephyr
+---
 
-A C++20 coroutine runtime project for Linux, focused on asynchronous execution and runtime foundations.
+**Other interests** · Piano and fiction writing.
 
-## Interests
-
-Beyond these projects, I explore AI runtime and serving systems, GPU performance, graph intelligence, world models, and reinforcement learning.
-
-I also build local tools that connect research, knowledge management, and day-to-day engineering.
-
-## How I Work
-
-- Build in small, verifiable steps with clear contracts and explicit failure behavior.
-- Keep architecture grounded in code, tests, and reproducible checks.
-- Use AI tools as engineering collaborators, and verify their output against implementation evidence.
-
-## Contact
-
-- GitHub: [@MACCCTK](https://github.com/MACCCTK)
-- Website: [MACCCTK.github.io](https://MACCCTK.github.io)
-- Email: wanwwrhdyj@gmail.com
+[MACCCTK.github.io](https://MACCCTK.github.io) · [Email](mailto:wanwwrhdyj@gmail.com)
