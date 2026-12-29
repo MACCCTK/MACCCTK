@@ -12,16 +12,16 @@
 
 <table width="100%">
   <tr>
-    <td width="22%"><code>Sptem-graph</code></td>
-    <td><strong>Forget one episode?</strong> Keep only the steps still backed by evidence.</td>
+    <td width="28%"><code>Sptem-graph</code></td>
+    <td><strong>Forget one episode?</strong> Keep what the evidence supports.</td>
   </tr>
   <tr>
-    <td width="22%"><code>Agent-consensus</code></td>
+    <td width="28%"><code>Agent-consensus</code></td>
     <td><strong>Bug report outvoted?</strong> Let a verified repro win.</td>
   </tr>
   <tr>
-    <td width="22%"><code>Zypher</code></td>
-    <td><strong>Hit cancel. Buffer safe to reuse?</strong> Pin down the last buffer access.</td>
+    <td width="28%"><code>Zypher</code></td>
+    <td><strong>Safe to reuse after cancel?</strong> Find the last buffer access.</td>
   </tr>
 </table>
 
