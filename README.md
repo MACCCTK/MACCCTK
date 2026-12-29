@@ -10,11 +10,20 @@
 
 ### <img src="./assets/open-questions.svg" width="280" alt="Open questions">
 
-**Forget one episode?**　`sptem-graph` · Keep only the steps still backed by evidence.
-
-**Bug report outvoted?**　`agent-consensus` · Let a verified repro win.
-
-**Hit cancel. Buffer safe to reuse?**　`Zypher` · Pin down the last buffer access.
+<table width="100%">
+  <tr>
+    <td width="22%"><code>Sptem-graph</code></td>
+    <td><strong>Forget one episode?</strong> Keep only the steps still backed by evidence.</td>
+  </tr>
+  <tr>
+    <td width="22%"><code>Agent-consensus</code></td>
+    <td><strong>Bug report outvoted?</strong> Let a verified repro win.</td>
+  </tr>
+  <tr>
+    <td width="22%"><code>Zypher</code></td>
+    <td><strong>Hit cancel. Buffer safe to reuse?</strong> Pin down the last buffer access.</td>
+  </tr>
+</table>
 
 ### <img src="./assets/interests.svg" width="280" alt="Interests">
 
