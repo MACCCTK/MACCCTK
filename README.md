@@ -3,26 +3,28 @@
   <img src="./assets/chip-light.svg" width="100%" alt="Carlos — GPU Computing &amp; Runtime Systems">
 </picture>
 
-I build tools for AI agents and study how GPU kernels move data.
+I study how GPU kernels move data. I also build tools for AI agents.
 
-## Right now
+> **Learning** · CUDA reductions and tiled matrix multiplication. When can threads safely reuse shared memory?<br>
+> **Working on** · Designing a memory system for personal agents that learn from experience.
 
-- **Learning CUDA** — I'm using reductions and tiled matrix multiplication to learn when threads can safely reuse shared memory.
-- **Designing agent memory** — How can a personal agent forget one experience without losing a skill it learned from several others?
+## Three questions behind my projects
 
-## Selected work
+**01 / Can an agent forget one experience without losing a skill?**<br>
+`sptem-graph` · The goal is to trace a skill back to the experiences that taught it. Forget one, and the agent should keep what it learned from the others.
 
-**sptem-graph** · Rust<br>
-A memory library for coding agents. It lets you trace a rule back to its source and retire it when the evidence changes.
+**02 / What if the only reviewer who spots a bug gets outvoted?**<br>
+`agent-consensus` · I'm exploring when an independently verified counterexample should override a vote among AI reviewers.
 
-**agent-consensus** · C++20<br>
-In a simulated code review, a verified counterexample overturned a 2–1 majority. The library keeps the original votes so you can replay the decision.
+**03 / Why would a robot follow an old command after recovery?**<br>
+`ros2-fault-contract` · My goal is to find sequences of faults that break recovery in ROS 2 and turn them into short regression tests maintainers can replay.
 
-**ros2-fault-contract** · ROS 2<br>
-I test controller recovery in simulation. I shrank a case where a controller accepted a stale command from eight steps to six. The injected bug reproduced on all ten replays.
+## Interests
+
+**Research**　GPU architecture · World models · Reinforcement learning<br>
+**Building**　Personal agents · Knowledge systems · Developer tools<br>
+**Beyond engineering**　Piano · Music composition · Fiction writing
 
 ---
-
-**Other interests** · Piano and fiction writing.
 
 [MACCCTK.github.io](https://MACCCTK.github.io) · [Email](mailto:wanwwrhdyj@gmail.com)
